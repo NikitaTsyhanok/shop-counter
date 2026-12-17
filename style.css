@@ -50,28 +50,40 @@ body {
 
 .products-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
   gap: 16px;
 }
 
 .product-card {
   border: 1px solid #e5e7eb;
   border-radius: 8px;
-  padding: 16px;
+  padding: 14px;
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
-  gap: 14px;
+  gap: 10px;
 }
 
-.product-title {
+.product-img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.item-title {
   font-weight: bold;
   font-size: 16px;
 }
 
-.product-price {
+.price_weight {
+  color: #6b7280;
+  font-size: 13px;
+}
+
+.price_currency {
   color: #2563eb;
   font-weight: bold;
+  font-size: 16px;
 }
 
 .items.counter-wrapper {
@@ -103,6 +115,86 @@ body {
   text-align: center;
   font-weight: bold;
   padding: 0 8px;
+}
+
+.add-to-cart-btn {
+  margin-top: auto;
+  padding: 10px 12px;
+  border: 1px solid #f59e0b;
+  background: #fffbeb;
+  color: #b45309;
+  font-weight: bold;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.add-to-cart-btn:hover {
+  background: #fef3c7;
+}
+
+.cart-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.cart-item {
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 12px;
+  background: #fafafa;
+}
+
+.cart-item_top {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.cart-item_img img {
+  width: 64px;
+  height: 64px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.cart-item__desc {
+  flex: 1;
+}
+
+.cart-item_title {
+  font-weight: bold;
+  font-size: 15px;
+  margin-bottom: 4px;
+}
+
+.cart-item_weight {
+  font-size: 12px;
+  color: #6b7280;
+  margin-bottom: 8px;
+}
+
+.cart-item_details {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.items.items--small .items_control {
+  width: 26px;
+  height: 26px;
+}
+
+.items.items--small .items_current {
+  min-width: 28px;
+  font-size: 14px;
+}
+
+.price_currency--small {
+  font-weight: bold;
+  color: #111827;
+  font-size: 14px;
 }
 
 .cart-empty {

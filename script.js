@@ -11,7 +11,7 @@ window.addEventListener("click", function (event) {
     }
 
     if (event.target.dataset.action === "minus") {
-      if (parseInt(counter.innerText) > 1) {
+      if (parseInt(counter.innerText, 10) > 1) {
         counter.innerText = --counter.innerText;
       }
     }

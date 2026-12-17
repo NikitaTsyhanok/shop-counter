@@ -3,22 +3,24 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Інтернет-магазин - Лічильник товарів</title>
+  <title>Інтернет-магазин - Лічильник та кошик товарів</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header class="header">
     <h1>Інтернет-магазин</h1>
-    <p>Практичне завдання: лічильник товарів у картках (JS)</p>
+    <p>Практичне завдання: лічильник товарів та наповнення кошика (JS)</p>
   </header>
 
   <main class="shop-container">
     <section class="products-column">
       <h2>Картки товарів</h2>
       <div class="products-grid">
-        <article class="product-card">
-          <div class="product-title">Бездротові навушники</div>
-          <div class="product-price">1 899 грн</div>
+        <article class="card product-card" data-id="01">
+          <img class="product-img" src="https://placehold.co/300x180?text=Roll+1" alt="Філадельфія з лососем">
+          <div class="item-title">Філадельфія з лососем</div>
+          <div class="price_weight" data-items-in-box="6 шт.">6 шт. / 180г.</div>
+          <div class="price_currency">350 грн.</div>
           <div class="details-wrapper">
             <div class="items counter-wrapper">
               <div class="items_control" data-action="minus">-</div>
@@ -26,11 +28,14 @@
               <div class="items_control" data-action="plus">+</div>
             </div>
           </div>
+          <button data-cart type="button" class="add-to-cart-btn">+ у кошик</button>
         </article>
 
-        <article class="product-card">
-          <div class="product-title">Механічна клавіатура</div>
-          <div class="product-price">2 450 грн</div>
+        <article class="card product-card" data-id="02">
+          <img class="product-img" src="https://placehold.co/300x180?text=Roll+2" alt="Футомак з лососем">
+          <div class="item-title">Футомак з лососем</div>
+          <div class="price_weight" data-items-in-box="8 шт.">8 шт. / 290г.</div>
+          <div class="price_currency">250 грн.</div>
           <div class="details-wrapper">
             <div class="items counter-wrapper">
               <div class="items_control" data-action="minus">-</div>
@@ -38,11 +43,14 @@
               <div class="items_control" data-action="plus">+</div>
             </div>
           </div>
+          <button data-cart type="button" class="add-to-cart-btn">+ у кошик</button>
         </article>
 
-        <article class="product-card">
-          <div class="product-title">Ігрова миша</div>
-          <div class="product-price">1 250 грн</div>
+        <article class="card product-card" data-id="03">
+          <img class="product-img" src="https://placehold.co/300x180?text=Roll+3" alt="Каліфорнія темпура">
+          <div class="item-title">Каліфорнія темпура</div>
+          <div class="price_weight" data-items-in-box="8 шт.">8 шт. / 240г.</div>
+          <div class="price_currency">290 грн.</div>
           <div class="details-wrapper">
             <div class="items counter-wrapper">
               <div class="items_control" data-action="minus">-</div>
@@ -50,16 +58,19 @@
               <div class="items_control" data-action="plus">+</div>
             </div>
           </div>
+          <button data-cart type="button" class="add-to-cart-btn">+ у кошик</button>
         </article>
       </div>
     </section>
 
     <aside class="cart-column">
-      <h2>Кошик</h2>
-      <p class="cart-empty">Товари у кошику поки не додані (лічильники в картках готові до роботи).</p>
+      <h2>Ваше замовлення</h2>
+      <div class="cart-wrapper"></div>
+      <p class="cart-empty">Кошик порожній</p>
     </aside>
   </main>
 
   <script src="script.js"></script>
+  <script src="cart.js"></script>
 </body>
 </html>
