@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Інтернет-магазин - Лічильник товарів</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <h1>Інтернет-магазин</h1>
+    <p>Практичне завдання: лічильник товарів у картках (JS)</p>
+  </header>
+
+  <main class="shop-container">
+    <section class="products-column">
+      <h2>Картки товарів</h2>
+      <div class="products-grid">
+        <article class="product-card">
+          <div class="product-title">Бездротові навушники</div>
+          <div class="product-price">1 899 грн</div>
+          <div class="details-wrapper">
+            <div class="items counter-wrapper">
+              <div class="items_control" data-action="minus">-</div>
+              <div class="items_current" data-counter>1</div>
+              <div class="items_control" data-action="plus">+</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-title">Механічна клавіатура</div>
+          <div class="product-price">2 450 грн</div>
+          <div class="details-wrapper">
+            <div class="items counter-wrapper">
+              <div class="items_control" data-action="minus">-</div>
+              <div class="items_current" data-counter>1</div>
+              <div class="items_control" data-action="plus">+</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-title">Ігрова миша</div>
+          <div class="product-price">1 250 грн</div>
+          <div class="details-wrapper">
+            <div class="items counter-wrapper">
+              <div class="items_control" data-action="minus">-</div>
+              <div class="items_current" data-counter>1</div>
+              <div class="items_control" data-action="plus">+</div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <aside class="cart-column">
+      <h2>Кошик</h2>
+      <p class="cart-empty">Товари у кошику поки не додані (лічильники в картках готові до роботи).</p>
+    </aside>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
