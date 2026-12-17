@@ -18,13 +18,15 @@ window.addEventListener("click", function (event) {
         parseInt(counter.innerText, 10) === 1
       ) {
         event.target.closest(".cart-item").remove();
-
-        const cartWrapper = document.querySelector(".cart-wrapper");
-        const cartEmpty = document.querySelector(".cart-empty");
-        if (cartWrapper && cartEmpty && cartWrapper.children.length === 0) {
-          cartEmpty.style.display = "";
-        }
+        toggleCartStatus();
       }
+    }
+
+    if (event.target.closest(".cart-wrapper")) {
+      calcCartPrice1();
     }
   }
 });
+
+toggleCartStatus();
+calcCartPrice1();

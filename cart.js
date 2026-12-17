@@ -1,5 +1,4 @@
 const cartWrapper = document.querySelector(".cart-wrapper");
-const cartEmpty = document.querySelector(".cart-empty");
 
 window.addEventListener("click", function (event) {
   if (event.target.hasAttribute("data-cart")) {
@@ -14,8 +13,6 @@ window.addEventListener("click", function (event) {
       price: card.querySelector(".price_currency").innerText,
       counter: card.querySelector("[data-counter]").innerText,
     };
-
-    console.log(productInfo);
 
     const itemInCart = cartWrapper.querySelector(
       `[data-id="${productInfo.id}"]`
@@ -54,10 +51,9 @@ window.addEventListener("click", function (event) {
       cartWrapper.insertAdjacentHTML("beforeend", cartItemHTML);
     }
 
-    if (cartEmpty) {
-      cartEmpty.style.display = "none";
-    }
-
     card.querySelector("[data-counter]").innerText = "1";
+
+    toggleCartStatus();
+    calcCartPrice1();
   }
 });

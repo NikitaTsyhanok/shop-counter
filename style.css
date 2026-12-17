@@ -11,6 +11,10 @@ body {
   padding: 24px;
 }
 
+.none {
+  display: none;
+}
+
 .header {
   max-width: 1100px;
   margin: 0 auto 24px;
@@ -200,6 +204,54 @@ body {
 .cart-empty {
   color: #6b7280;
   font-size: 14px;
+  margin-bottom: 12px;
+}
+
+.cart-total {
+  margin-top: 16px;
+  padding-top: 12px;
+  border-top: 1px solid #e5e7eb;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.cart-total-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+}
+
+.cart-total-sum {
+  font-size: 16px;
+}
+
+.order-box {
+  margin-top: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.order-input {
+  padding: 9px 10px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.order-btn {
+  padding: 10px 12px;
+  border: none;
+  background: #2563eb;
+  color: #ffffff;
+  font-weight: bold;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.order-btn:hover {
+  background: #1d4ed8;
 }
 
 @media (max-width: 768px) {
